@@ -8,6 +8,10 @@ function reload() {
 }
 
 export PATH="$HOME/bin:$HOME/.local/bin:$PATH"
+
+# GNU
+export PATH="/opt/homebrew/opt/make/libexec/gnubin:$PATH"
+
 export EDITOR="vim"
 GPG_TTY=$(tty)
 export GPG_TTY
