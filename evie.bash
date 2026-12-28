@@ -20,6 +20,8 @@ export BASH_SILENCE_DEPRECATION_WARNING=1
 CURRENT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" >/dev/null && pwd)"
 MODULES_DIR="${CURRENT_DIR}/modules"
 
+export PATH="$HOME/.opencode/bin:$PATH"
+
 # directory helpers and vars loaded first since other things might depend on it
 [[ -s ${MODULES_DIR}/dirs.bash ]] && source "${MODULES_DIR}/dirs.bash"
 
