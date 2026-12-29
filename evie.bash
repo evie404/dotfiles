@@ -22,6 +22,14 @@ MODULES_DIR="${CURRENT_DIR}/modules"
 
 export PATH="$HOME/.opencode/bin:$PATH"
 
+if [[ -d "/stash-bigly/eviedev/.cache/claude" ]]; then
+  export CLAUDE_CODE_TMPDIR="/stash-bigly/eviedev/.cache/claude"
+fi
+
+if [[ -d "/stash-bigly/eviedev/.cache/opencode" ]]; then
+  export OPENCODE_CACHE_DIR="/stash-bigly/eviedev/.cache/opencode"
+fi
+
 # directory helpers and vars loaded first since other things might depend on it
 [[ -s ${MODULES_DIR}/dirs.bash ]] && source "${MODULES_DIR}/dirs.bash"
 
