@@ -30,6 +30,10 @@ if [[ -d "/stash-bigly/eviedev/.cache/opencode" ]]; then
   export OPENCODE_CACHE_DIR="/stash-bigly/eviedev/.cache/opencode"
 fi
 
+alias codex-p='CODEX_HOME="$HOME/.codex-personal" codex'
+alias codex-w1='CODEX_HOME="$HOME/.codex-work1" codex'
+alias codex-w2='CODEX_HOME="$HOME/.codex-work2" codex'
+
 # directory helpers and vars loaded first since other things might depend on it
 [[ -s ${MODULES_DIR}/dirs.bash ]] && source "${MODULES_DIR}/dirs.bash"
 
